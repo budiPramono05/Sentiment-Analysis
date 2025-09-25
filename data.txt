@@ -1,0 +1,103 @@
+Pengalaman ini benar-benar luar biasa!|||Positive
+Aku tidak pernah merasa sepuas ini sebelumnya.|||Positive
+Sangat buruk, saya tidak akan membeli lagi.|||Negative
+Tidak ada yang berbeda dari biasanya, hanya standar saja.|||Neutral
+Aku sangat senang dengan hasil yang diberikan.|||Positive
+Kualitas produk ini benar-benar mengecewakan.|||Negative
+Tidak ada hal yang menonjol dari pengalaman ini.|||Neutral
+Aku merasa dihargai sebagai pelanggan, luar biasa!|||Positive
+Pengiriman sangat lambat, tidak sesuai dengan harapan.|||Negative
+Pengalaman ini biasa saja, tidak ada yang bisa dikenang.|||Neutral
+Harganya terjangkau dan kualitasnya sangat bagus!|||Positive
+Saya sangat kecewa, barang tidak sesuai gambar.|||Negative
+Pengalaman ini netral, tidak baik atau buruk.|||Neutral
+Saya sangat puas dengan pelayanan di tempat ini.|||Positive
+Jawir.|||Negative
+Biasa saja, tidak ada yang istimewa dari produk ini.|||Neutral
+Semuanya sempurna, dari awal hingga akhir!|||Positive
+Pelayanannya buruk dan tidak profesional.|||Negative
+Tidak ada yang spesial dari pengalaman ini.|||Neutral
+Aku sangat bahagia bisa mencobanya!|||Positive
+Pengalaman yang sangat buruk, tidak sesuai ekspektasi.|||Negative
+Biasa saja, tidak ada yang membuat pengalaman ini berkesan.|||Neutral
+Ini adalah produk terbaik yang pernah saya beli!|||Positive
+Kualitas produk sangat rendah, sangat mengecewakan.|||Negative
+Tidak ada perasaan apa-apa, hanya pengalaman biasa.|||Neutral
+Pengiriman cepat dan pelayanannya luar biasa.|||Positive
+Aku sangat puas dengan hasil akhirnya.|||Positive
+Harganya mahal dan tidak sebanding dengan kualitasnya.|||Negative
+Tidak ada yang istimewa, hanya seperti biasanya.|||Neutral
+Ini adalah pengalaman paling menyedihkan yang pernah aku alami.|||Negative
+Makanannya enak, pelayanan juga ramah.|||Positive
+Aku kecewa, produk ini tidak sesuai deskripsi.|||Negative
+Perasaan saya campur aduk, antara senang dan ragu.|||Neutral
+Produk ini sempurna, sangat direkomendasikan!|||Positive
+Layanan pelanggan sangat buruk, membuat frustrasi.|||Negative
+Biasa saja, tidak ada yang membuat terkesan.|||Neutral
+Aplikasi ini sangat mudah digunakan.|||Positive
+Barang rusak saat diterima, sangat mengecewakan.|||Negative
+Pengalaman ini netral, tidak buruk tapi juga tidak luar biasa.|||Neutral
+Aku sangat terhibur dengan acara ini.|||Positive
+Pelayanan sangat lambat dan tidak memuaskan.|||Negative
+Tidak ada yang menarik dari tempat ini.|||Neutral
+Tempat ini indah dan sangat menyenangkan.|||Positive
+Rasa makanannya hambar dan tidak enak.|||Negative
+Ini adalah pengalaman yang biasa saja.|||Neutral
+Aku sangat menyukai layanan ini, sungguh luar biasa!|||Positive
+Kualitasnya jauh di bawah ekspektasi saya.|||Negative
+Pengalaman ini tidak memberikan kesan apapun.|||Neutral
+Produk ini benar-benar fantastis, saya akan membelinya lagi!|||Positive
+Pelayanan buruk dan produk cacat, sangat mengecewakan.|||Negative
+Tidak ada sesuatu yang istimewa dari produk ini.|||Neutral
+Aku merasa sangat puas dengan pengalaman ini.|||Positive
+Produk ini mengecewakan, sangat tidak direkomendasikan.|||Negative
+Pengalaman ini biasa saja, tidak ada yang menonjol.|||Neutral
+Pengiriman sangat cepat dan produknya sangat bagus!|||Positive
+Saya kecewa berat dengan hasil akhirnya.|||Negative
+Pengalaman ini cukup netral, tidak ada perasaan spesial.|||Neutral
+Luar biasa! Ini adalah pengalaman terbaik dalam hidupku!|||Positive
+Pelayanan lambat dan tidak responsif, sangat buruk.|||Negative
+Tidak ada yang menarik, semuanya berjalan biasa saja.|||Neutral
+Aku sangat senang dengan hasil yang kudapatkan!|||Positive
+Harganya mahal tapi kualitasnya tidak sesuai.|||Negative
+Tidak ada perasaan apapun, hanya pengalaman biasa.|||Neutral
+Produk ini luar biasa, lebih dari yang saya harapkan!|||Positive
+Saya merasa sangat kecewa, benar-benar di bawah standar.|||Negative
+Pengalaman ini netral, tidak memberikan kesan apapun.|||Neutral
+Sungguh pengalaman yang menyenangkan, saya puas!|||Positive
+Ini adalah pengalaman terburuk yang pernah saya alami.|||Negative
+Biasa saja, tidak ada hal yang membuatku terkesan.|||Neutral
+Aku sangat puas dengan pelayanan yang diberikan.|||Positive
+Produk ini tidak layak untuk dibeli, sangat mengecewakan.|||Negative
+Tidak ada yang spesial dari pengalaman ini, netral saja.|||Neutral
+Aku sangat bahagia dengan hasil yang kudapatkan.|||Positive
+Sungguh mengecewakan, kualitas jauh di bawah standar.|||Negative
+Pengalaman ini terasa biasa saja, tidak ada yang menonjol.|||Neutral
+Produk ini benar-benar luar biasa, saya sangat menyukainya!|||Positive
+Saya sangat kecewa dengan pelayanan yang diberikan.|||Negative
+Pengalaman ini terasa netral, tidak ada yang terlalu bagus atau buruk.|||Neutral
+Aku merasa sangat bahagia dengan hasil produk ini!|||Positive
+Ini adalah salah satu pengalaman terburuk yang pernah saya alami.|||Negative
+Tidak ada hal yang istimewa, semuanya terasa biasa saja.|||Neutral
+Pelayanannya sangat memuaskan, saya akan kembali lagi.|||Positive
+Barang tiba dalam kondisi rusak, sangat mengecewakan.|||Negative
+Pengalaman ini tidak memberikan kesan mendalam, netral saja.|||Neutral
+Saya sangat terkesan dengan kualitas produk ini!|||Positive
+Kualitasnya buruk, tidak sesuai dengan harga yang dibayarkan.|||Negative
+Tidak ada hal yang membuatku merasa senang atau kecewa.|||Neutral
+Sungguh pengalaman yang luar biasa, sangat puas!|||Positive
+Pelayanannya sangat lambat, benar-benar mengecewakan.|||Negative
+Tidak ada perasaan yang berarti dari pengalaman ini.|||Neutral
+Produk ini sangat memuaskan, lebih dari ekspektasi saya!|||Positive
+Pengalaman ini sangat buruk, saya tidak akan kembali lagi.|||Negative
+Rasanya biasa saja, tidak terlalu mengesankan.|||Neutral
+Aku sangat puas dengan layanan yang diberikan.|||Positive
+Ini adalah pengalaman paling mengecewakan dalam hidupku.|||Negative
+Tidak ada yang menonjol, semuanya terasa biasa saja.|||Neutral
+Produk ini sangat bagus, sesuai dengan deskripsi.|||Positive
+Pelayanannya sangat buruk, saya kecewa.|||Negative
+Pengalaman ini tidak memberikan kesan apa-apa, netral.|||Neutral
+Aku merasa sangat senang setelah mencobanya!|||Positive
+Barang tidak sesuai dengan yang dijanjikan, sangat mengecewakan.|||Negative
+Biasa saja, tidak ada yang spesial dari pengalaman ini.|||Neutral
+budi pramono|||Positive
